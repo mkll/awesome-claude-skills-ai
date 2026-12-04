@@ -161,6 +161,7 @@ See the [official repo](https://github.com/anthropics/skills) and [creation guid
 | **jeffersonwarrior/claudisms** | [![Source Code](https://img.shields.io/badge/source-code-blue?logo=github)](https://github.com/jeffersonwarrior/claudisms)                  | SMS messaging integration               |
 | **obra/defense-in-depth** | [![Source Code](https://img.shields.io/badge/source-code-blue?logo=github)](https://github.com/obra/superpowers/blob/main/skills/defense-in-depth/SKILL.md)                            | Multi-layered security approaches       |
 | **haunchen/n8n-skill** | [![Source Code](https://img.shields.io/badge/source-code-blue?logo=github)](https://github.com/haunchen/n8n-skills) | Enables AI assistants to understand and operate n8n workflows with information on 542 nodes and 20 templates. |
+| **truckerfetch/truckerfetch** | [![Source Code](https://img.shields.io/badge/source-code-blue?logo=github)](https://github.com/truckerfetch/truckerfetch-agent-skills/tree/main/skills/truckerfetch) | Research U.S. motor carrier authority and observed insurance filings with source dates. Live data requires TruckerFetch Pro. |
 
 ## Articles and Tutorials
 
